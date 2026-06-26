@@ -1,0 +1,19 @@
+package com.fifgroup.restfifsetupntmc.DTO;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class UpdateBookDto {
+    private Long idBook;
+    private String title;
+    private String author;
+
+    private Long idStock;
+    private Integer stock;
+}
